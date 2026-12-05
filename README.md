@@ -1,5 +1,7 @@
 # ⚡ Electrical Design Assistant
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://kuwait-electrical-design.streamlit.app/)
+
 A web app that does the first-pass electrical design of a small building.
 You enter its loads (AC units, lighting, pumps, sockets) and get:
 
@@ -12,7 +14,7 @@ You enter its loads (AC units, lighting, pumps, sockets) and get:
 Built with Python and Streamlit. Every calculation has tests checked against
 worked examples done by hand.
 
-> **Live demo:** _add your Streamlit Cloud link here_
+> **Live demo:** https://kuwait-electrical-design.streamlit.app/
 
 ## Why I built it
 
