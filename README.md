@@ -1,5 +1,6 @@
 # ⚡ Electrical Design Assistant
 
+[![tests](https://github.com/ryanthomasbee-netizen/electrical-design-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/ryanthomasbee-netizen/electrical-design-assistant/actions/workflows/tests.yml)
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://kuwait-electrical-design.streamlit.app/)
 
 A web app that does the first-pass electrical design of a small building.
