@@ -1,3 +1,4 @@
-streamlit>=1.40
-pandas>=2.0
-pytest>=8.0
+# Libraries the app needs. Versions are pinned (==) to the ones the tests
+# passed with, so the live site always installs exactly these.
+streamlit==1.68.0
+pandas==3.1.2

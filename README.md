@@ -49,7 +49,7 @@ git clone https://github.com/ryanthomasbee-netizen/electrical-design-assistant.g
 cd electrical-design-assistant
 python -m venv .venv
 # Windows: .venv\Scripts\activate     macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements-dev.txt   # app + test tools
 streamlit run app.py
 ```
 
